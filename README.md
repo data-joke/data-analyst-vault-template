@@ -62,10 +62,6 @@ DataAnalyst-Vault/
 | 用其他数据源 | 改 `.mcp.json`（MySQL / PostgreSQL / 其他 MCP 服务器均可） |
 | 扩展能力 | 在 `.claude/skills/` 下加你自己的 skill（SKILL.md 通用格式） |
 
-## 可移植到其他 agent
-
-CLAUDE.md 的规则与 SKILL.md 技能是通用格式，可搬到 Cursor / WorkBuddy / 其他 Claude 客户端，改法见 [_For_Other_Agents.md](_For_Other_Agents.md)。
-
 
 
 ---

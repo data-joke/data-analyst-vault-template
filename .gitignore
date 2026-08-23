@@ -2,9 +2,11 @@
 .mcp.json
 .mcp.json.local
 
-# 真实数据与产出（仅本地；目录保留为空骨架）
+# 真实数据与产出（仅本地；目录保留为空骨架，用 .gitkeep 占位）
 50_Temporary/*
+!50_Temporary/.gitkeep
 30_Reports/*
+!30_Reports/.gitkeep
 
 # 个人/本机配置与状态
 .obsidian/
